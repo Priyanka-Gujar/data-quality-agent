@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files
+*.csv
+*.parquet
+*.xlsx
+*.json
+!examples/*.csv
+
+# Reports
+quality_report.*
+*_repaired.csv
+
+# Environment
+.env
+.env.local
+dqa_env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
